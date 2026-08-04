@@ -1,6 +1,6 @@
 A ZFC-compliant mathematical framework modeling the nontrivial zeros of the Riemann zeta function via non-Hermitian CPT-symmetric scattering on Adelic Gelfand Triples.
 
-This project formulates a ZFC-compliant operator framework for the Riemann Hypothesis (RH) by bridging algebraic number theory with the spectral theory of non-Hermitian open systems. Following the Hilbert–Pólya conjecture, we model the nontrivial zeros of the Riemann zeta function \zeta(s) as eigenvalues of a non-Hermitian, PT-symmetric scattering Hamiltonian {H}_{Adelic}}acting on a rigged Hilbert space over the Adèle ring {A} (the Adelic Gelfand Triple \Phi_{A} \subset \mathcal{H}_{CPT} \subset \Phi^\times_{A}).
+This project formulates a ZFC-compliant operator framework for the Riemann Hypothesis (RH) by bridging algebraic number theory with the spectral theory of non-Hermitian open systems. Following the Hilbert–Pólya conjecture, we model the nontrivial zeros of the Riemann zeta function $$\zeta(s)$$ as eigenvalues of a non-Hermitian, PT-symmetric scattering Hamiltonian {H}_{Adelic}}acting on a rigged Hilbert space over the Adèle ring $${A}$$ (the Adelic Gelfand Triple $$\Phi_{A} \subset \mathcal{H}_{CPT} \subset \Phi^\times_{A}$$).
 
 This system of equations is used to prove the hypothesis:
 
