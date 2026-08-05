@@ -17,3 +17,6 @@ $$
 $$
 
 #RiemannHypothesis #RH #ClayMath
+
+## Licensing
+The source code and mathematical formulas in this repository are licensed under the MIT License. The text content is licensed under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) License.
